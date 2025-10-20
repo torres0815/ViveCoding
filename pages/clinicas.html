@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínicas - ETS InfoPlus</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav>
+      <a href="../index.html" class="logo">
+        <span>❤️</span> ETS InfoPlus
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="educacion.html">Educación</a></li>
+        <li><a href="autoevaluacion.html">Autoevaluación</a></li>
+        <li><a href="clinicas.html">Clínicas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">Localización de Clínicas</h1>
+
+      <!-- SEARCH BAR -->
+      <div style="margin-bottom: 2rem;">
+        <input type="text" id="clinic-search" placeholder="Busca por nombre, dirección o servicio..." style="width: 100%; padding: 1rem; border: 1px solid var(--border-color); border-radius: 0.375rem; font-size: 1rem;">
+        <p style="margin-top: 0.5rem; color: var(--text-light); font-size: 0.9rem;">📍 Se encontraron <strong id="results-count">6</strong> clínica(s) especializada(s) en ETS</p>
+      </div>
+
+      <!-- CLINICS LIST -->
+      <div id="clinics-list" class="grid grid-2">
+        <!-- CLINIC 1 -->
+        <div class="clinic-card card">
+          <div class="card-header">
+            <div style="display: flex; justify-content: space-between; align-items: start;">
+              <div>
+                <h3 class="card-title">Clínica ETS Centro</h3>
+                <div style="display: flex; align-items: center; gap: 0.25rem; margin-top: 0.5rem;">
+                  <span style="color: #fbbf24;">★★★★★</span>
+                  <span style="font-weight: bold;">4.8</span>
+                </div>
+              </div>
+              <div style="background-color: #dbeafe; color: #0c4a6e; padding: 0.5rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">2.3 km</div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📍 Dirección</strong>
+              <p>Calle 50 #10-20, Medellín</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📞 Teléfono</strong>
+              <p><a href="tel:+5742345678" style="color: var(--primary-color); text-decoration: none;">+57 4 2345678</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">⏰ Horario</strong>
+              <p>Lun-Vie: 8am-6pm, Sab: 9am-2pm</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">🌐 Sitio Web</strong>
+              <p><a href="https://www.clinicaetscentro.com" target="_blank" style="color: var(--primary-color); text-decoration: none;">www.clinicaetscentro.com</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">Servicios</strong>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem;">
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Pruebas VIH</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Clamidia</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Gonorrea</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Sífilis</span>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+              <button class="btn btn-secondary" onclick="window.open('https://www.google.com/maps/search/Calle+50+%2310-20,+Medellín', '_blank')" style="flex: 1;">Ver en Mapa</button>
+              <button class="btn btn-primary" onclick="window.location.href='tel:+5742345678'" style="flex: 1;">Llamar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLINIC 2 -->
+        <div class="clinic-card card">
+          <div class="card-header">
+            <div style="display: flex; justify-content: space-between; align-items: start;">
+              <div>
+                <h3 class="card-title">Centro de Salud Sexual</h3>
+                <div style="display: flex; align-items: center; gap: 0.25rem; margin-top: 0.5rem;">
+                  <span style="color: #fbbf24;">★★★★☆</span>
+                  <span style="font-weight: bold;">4.6</span>
+                </div>
+              </div>
+              <div style="background-color: #dbeafe; color: #0c4a6e; padding: 0.5rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">1.8 km</div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📍 Dirección</strong>
+              <p>Carrera 80 #45-30, Medellín</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📞 Teléfono</strong>
+              <p><a href="tel:+5743456789" style="color: var(--primary-color); text-decoration: none;">+57 4 3456789</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">⏰ Horario</strong>
+              <p>Lun-Vie: 7am-7pm, Sab: 8am-4pm</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">🌐 Sitio Web</strong>
+              <p><a href="https://www.centrosalud.com" target="_blank" style="color: var(--primary-color); text-decoration: none;">www.centrosalud.com</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">Servicios</strong>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem;">
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">VPH</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Herpes</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Hepatitis B</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Asesoramiento</span>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+              <button class="btn btn-secondary" onclick="window.open('https://www.google.com/maps/search/Carrera+80+%2345-30,+Medellín', '_blank')" style="flex: 1;">Ver en Mapa</button>
+              <button class="btn btn-primary" onclick="window.location.href='tel:+5743456789'" style="flex: 1;">Llamar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLINIC 3 -->
+        <div class="clinic-card card">
+          <div class="card-header">
+            <div style="display: flex; justify-content: space-between; align-items: start;">
+              <div>
+                <h3 class="card-title">Clínica Especializada en ETS</h3>
+                <div style="display: flex; align-items: center; gap: 0.25rem; margin-top: 0.5rem;">
+                  <span style="color: #fbbf24;">★★★★★</span>
+                  <span style="font-weight: bold;">4.7</span>
+                </div>
+              </div>
+              <div style="background-color: #dbeafe; color: #0c4a6e; padding: 0.5rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">3.1 km</div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📍 Dirección</strong>
+              <p>Avenida Paseo Peatonal #25-15, Medellín</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📞 Teléfono</strong>
+              <p><a href="tel:+5744567890" style="color: var(--primary-color); text-decoration: none;">+57 4 4567890</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">⏰ Horario</strong>
+              <p>Lun-Sab: 9am-5pm</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">🌐 Sitio Web</strong>
+              <p><a href="https://www.clinicaespecializada.com" target="_blank" style="color: var(--primary-color); text-decoration: none;">www.clinicaespecializada.com</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">Servicios</strong>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem;">
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Todas las ETS</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Tratamiento</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Seguimiento</span>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+              <button class="btn btn-secondary" onclick="window.open('https://www.google.com/maps/search/Avenida+Paseo+Peatonal+%2325-15,+Medellín', '_blank')" style="flex: 1;">Ver en Mapa</button>
+              <button class="btn btn-primary" onclick="window.location.href='tel:+5744567890'" style="flex: 1;">Llamar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLINIC 4 -->
+        <div class="clinic-card card">
+          <div class="card-header">
+            <div style="display: flex; justify-content: space-between; align-items: start;">
+              <div>
+                <h3 class="card-title">Consultorio Médico Integral</h3>
+                <div style="display: flex; align-items: center; gap: 0.25rem; margin-top: 0.5rem;">
+                  <span style="color: #fbbf24;">★★★★☆</span>
+                  <span style="font-weight: bold;">4.5</span>
+                </div>
+              </div>
+              <div style="background-color: #dbeafe; color: #0c4a6e; padding: 0.5rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">2.7 km</div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📍 Dirección</strong>
+              <p>Calle 10 #80-50, Medellín</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📞 Teléfono</strong>
+              <p><a href="tel:+5745678901" style="color: var(--primary-color); text-decoration: none;">+57 4 5678901</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">⏰ Horario</strong>
+              <p>Lun-Vie: 8am-6pm</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">🌐 Sitio Web</strong>
+              <p><a href="https://www.consultoriointegral.com" target="_blank" style="color: var(--primary-color); text-decoration: none;">www.consultoriointegral.com</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">Servicios</strong>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem;">
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Diagnóstico</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Pruebas</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Vacunación VPH</span>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+              <button class="btn btn-secondary" onclick="window.open('https://www.google.com/maps/search/Calle+10+%2380-50,+Medellín', '_blank')" style="flex: 1;">Ver en Mapa</button>
+              <button class="btn btn-primary" onclick="window.location.href='tel:+5745678901'" style="flex: 1;">Llamar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLINIC 5 -->
+        <div class="clinic-card card">
+          <div class="card-header">
+            <div style="display: flex; justify-content: space-between; align-items: start;">
+              <div>
+                <h3 class="card-title">Centro de Prevención y Salud</h3>
+                <div style="display: flex; align-items: center; gap: 0.25rem; margin-top: 0.5rem;">
+                  <span style="color: #fbbf24;">★★★★★</span>
+                  <span style="font-weight: bold;">4.9</span>
+                </div>
+              </div>
+              <div style="background-color: #dbeafe; color: #0c4a6e; padding: 0.5rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">1.5 km</div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📍 Dirección</strong>
+              <p>Carrera 45 #90-60, Medellín</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📞 Teléfono</strong>
+              <p><a href="tel:+5746789012" style="color: var(--primary-color); text-decoration: none;">+57 4 6789012</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">⏰ Horario</strong>
+              <p>Lun-Sab: 8am-6pm</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">🌐 Sitio Web</strong>
+              <p><a href="https://www.centroprevención.com" target="_blank" style="color: var(--primary-color); text-decoration: none;">www.centroprevención.com</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">Servicios</strong>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem;">
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Prevención</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Educación</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Pruebas</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Tratamiento</span>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+              <button class="btn btn-secondary" onclick="window.open('https://www.google.com/maps/search/Carrera+45+%2390-60,+Medellín', '_blank')" style="flex: 1;">Ver en Mapa</button>
+              <button class="btn btn-primary" onclick="window.location.href='tel:+5746789012'" style="flex: 1;">Llamar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLINIC 6 -->
+        <div class="clinic-card card">
+          <div class="card-header">
+            <div style="display: flex; justify-content: space-between; align-items: start;">
+              <div>
+                <h3 class="card-title">Clínica de Salud Reproductiva</h3>
+                <div style="display: flex; align-items: center; gap: 0.25rem; margin-top: 0.5rem;">
+                  <span style="color: #fbbf24;">★★★★★</span>
+                  <span style="font-weight: bold;">4.7</span>
+                </div>
+              </div>
+              <div style="background-color: #dbeafe; color: #0c4a6e; padding: 0.5rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">2.9 km</div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📍 Dirección</strong>
+              <p>Avenida Bolívar #15-40, Medellín</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">📞 Teléfono</strong>
+              <p><a href="tel:+5747890123" style="color: var(--primary-color); text-decoration: none;">+57 4 7890123</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">⏰ Horario</strong>
+              <p>Lun-Vie: 9am-5pm, Sab: 10am-2pm</p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">🌐 Sitio Web</strong>
+              <p><a href="https://www.saludreproductiva.com" target="_blank" style="color: var(--primary-color); text-decoration: none;">www.saludreproductiva.com</a></p>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <strong style="color: var(--primary-color);">Servicios</strong>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem;">
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Ginecología</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Urología</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">ETS</span>
+                <span style="background-color: #dbeafe; color: #0c4a6e; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem;">Asesoramiento</span>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+              <button class="btn btn-secondary" onclick="window.open('https://www.google.com/maps/search/Avenida+Bolívar+%2315-40,+Medellín', '_blank')" style="flex: 1;">Ver en Mapa</button>
+              <button class="btn btn-primary" onclick="window.location.href='tel:+5747890123'" style="flex: 1;">Llamar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INFO SECTION -->
+      <div class="card mt-4" style="background-color: #dbeafe; border-color: #0284c7;">
+        <div class="card-header">
+          <h2 class="card-title" style="color: #0c4a6e;">¿Cómo Elegir una Clínica?</h2>
+        </div>
+        <div class="card-content" style="color: #0c4a6e;">
+          <ul style="list-style-position: inside; line-height: 1.8;">
+            <li>✓ Verifica que sea especializada en ETS y salud sexual</li>
+            <li>✓ Busca clínicas con buenas reseñas y calificaciones</li>
+            <li>✓ Confirma que ofrezcan pruebas diagnósticas confiables</li>
+            <li>✓ Asegúrate de que garanticen confidencialidad y privacidad</li>
+            <li>✓ Consulta sobre costos y opciones de pago disponibles</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>ETS InfoPlus</h3>
+        <p>Plataforma integral para educación y prevención de ETS.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="educacion.html">Educación</a></li>
+          <li><a href="autoevaluacion.html">Autoevaluación</a></li>
+          <li><a href="clinicas.html">Clínicas</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Información</h3>
+        <ul>
+          <li><a href="#privacidad">Privacidad</a></li>
+          <li><a href="#terminos">Términos</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <p>Email: info@etsinfopluss.com</p>
+        <p>Teléfono: +57 1 2345678</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 ETS InfoPlus. Todos los derechos reservados.</p>
+      <p style="margin-top: 0.5rem; font-size: 0.85rem;">Proyecto de investigación - Modalidad Prototipo</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
+

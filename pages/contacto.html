@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - ETS InfoPlus</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav>
+      <a href="../index.html" class="logo">
+        <span>❤️</span> ETS InfoPlus
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="educacion.html">Educación</a></li>
+        <li><a href="autoevaluacion.html">Autoevaluación</a></li>
+        <li><a href="clinicas.html">Clínicas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">Contacto</h1>
+
+      <!-- CONTACT INFO CARDS -->
+      <div class="grid grid-3 mb-4">
+        <div class="card">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem;">📧</div>
+          <h3 class="card-title">Email</h3>
+          <p>info@etsinfopluss.com</p>
+          <p style="color: var(--text-light); font-size: 0.9rem; margin-top: 0.5rem;">Responderemos en 24 horas</p>
+        </div>
+
+        <div class="card">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem;">📞</div>
+          <h3 class="card-title">Teléfono</h3>
+          <p>+57 1 2345678</p>
+          <p style="color: var(--text-light); font-size: 0.9rem; margin-top: 0.5rem;">Lun-Vie: 8am-6pm</p>
+        </div>
+
+        <div class="card">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem;">📍</div>
+          <h3 class="card-title">Ubicación</h3>
+          <p>Medellín, Colombia</p>
+          <p style="color: var(--text-light); font-size: 0.9rem; margin-top: 0.5rem;">Disponible en línea 24/7</p>
+        </div>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div class="card" style="max-width: 600px; margin: 0 auto;">
+        <div class="card-header">
+          <h2 class="card-title">Envíanos un Mensaje</h2>
+          <p class="card-subtitle">Completa el formulario y nos pondremos en contacto contigo pronto</p>
+        </div>
+        <div class="card-content">
+          <div id="success-message" class="alert alert-success hidden">
+            <div class="alert-icon">✓</div>
+            <div>
+              <strong>¡Mensaje Enviado!</strong>
+              <p>Gracias por tu mensaje. Nos pondremos en contacto contigo pronto.</p>
+            </div>
+          </div>
+
+          <form id="contact-form">
+            <div class="grid grid-2">
+              <div class="form-group">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="telefono">Teléfono (Opcional)</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+57 123 456 7890">
+            </div>
+
+            <div class="form-group">
+              <label for="asunto">Asunto</label>
+              <input type="text" id="asunto" name="asunto" placeholder="¿Cuál es el tema de tu consulta?" required>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos cómo podemos ayudarte..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">Enviar Mensaje</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- FAQ SECTION -->
+      <div style="margin-top: 3rem;">
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3 style="color: var(--primary-color); margin-bottom: 1rem;">¿Es confidencial la información?</h3>
+            <p>Sí, toda la información que proporciones es completamente confidencial y protegida según las leyes de privacidad.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="color: var(--primary-color); margin-bottom: 1rem;">¿Cuánto tiempo tarda la respuesta?</h3>
+            <p>Generalmente respondemos dentro de 24 horas hábiles. En casos urgentes, nos comunicaremos más rápido.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="color: var(--primary-color); margin-bottom: 1rem;">¿Puedo consultar anónimamente?</h3>
+            <p>Sí, puedes usar un seudónimo si lo prefieres, pero necesitamos un email válido para poder responderte.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="color: var(--primary-color); margin-bottom: 1rem;">¿Ofrecen atención médica directa?</h3>
+            <p>No somos un servicio médico directo, pero podemos orientarte hacia clínicas especializadas en tu área.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="color: var(--primary-color); margin-bottom: 1rem;">¿Hay costo por usar la plataforma?</h3>
+            <p>No, ETS InfoPlus es completamente gratuito. Nuestro objetivo es promover la salud y prevención.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="color: var(--primary-color); margin-bottom: 1rem;">¿Cómo reporto un problema técnico?</h3>
+            <p>Puedes enviarnos un email describiendo el problema o usar el formulario de contacto anterior.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>ETS InfoPlus</h3>
+        <p>Plataforma integral para educación y prevención de ETS.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="educacion.html">Educación</a></li>
+          <li><a href="autoevaluacion.html">Autoevaluación</a></li>
+          <li><a href="clinicas.html">Clínicas</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Información</h3>
+        <ul>
+          <li><a href="#privacidad">Privacidad</a></li>
+          <li><a href="#terminos">Términos</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <p>Email: info@etsinfopluss.com</p>
+        <p>Teléfono: +57 1 2345678</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 ETS InfoPlus. Todos los derechos reservados.</p>
+      <p style="margin-top: 0.5rem; font-size: 0.85rem;">Proyecto de investigación - Modalidad Prototipo</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
+

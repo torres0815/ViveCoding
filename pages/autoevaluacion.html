@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autoevaluación - ETS InfoPlus</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav>
+      <a href="../index.html" class="logo">
+        <span>❤️</span> ETS InfoPlus
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="educacion.html">Educación</a></li>
+        <li><a href="autoevaluacion.html">Autoevaluación</a></li>
+        <li><a href="clinicas.html">Clínicas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">Autoevaluación de Síntomas</h1>
+
+      <!-- ALERT -->
+      <div class="alert alert-info">
+        <div class="alert-icon">ℹ️</div>
+        <div>
+          <strong>Importante:</strong> Esta herramienta es solo para fines informativos y no reemplaza el diagnóstico médico profesional. Si experimentas síntomas, consulta con un profesional de salud calificado.
+        </div>
+      </div>
+
+      <!-- SYMPTOMS SECTION -->
+      <div id="symptoms-section">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">Selecciona tus Síntomas</h2>
+            <p class="card-subtitle">Marca todos los síntomas que hayas experimentado en los últimos 30 días</p>
+          </div>
+          <div class="card-content">
+            <div class="checkbox-group">
+              <div class="checkbox-item">
+                <input type="checkbox" id="flujo" class="symptom-checkbox" value="Flujo vaginal o peniano anormal">
+                <label for="flujo">Flujo vaginal o peniano anormal</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="dolor-orinar" class="symptom-checkbox" value="Dolor o ardor al orinar">
+                <label for="dolor-orinar">Dolor o ardor al orinar</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="dolor-relaciones" class="symptom-checkbox" value="Dolor durante relaciones sexuales">
+                <label for="dolor-relaciones">Dolor durante relaciones sexuales</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="dolor-abdominal" class="symptom-checkbox" value="Dolor abdominal o pélvico">
+                <label for="dolor-abdominal">Dolor abdominal o pélvico</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="sangrado" class="symptom-checkbox" value="Sangrado entre períodos menstruales">
+                <label for="sangrado">Sangrado entre períodos menstruales</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="ulcera" class="symptom-checkbox" value="Úlcera o llaga en genitales">
+                <label for="ulcera">Úlcera o llaga en genitales</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="verrugas" class="symptom-checkbox" value="Verrugas o protuberancias en genitales">
+                <label for="verrugas">Verrugas o protuberancias en genitales</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="ampollas" class="symptom-checkbox" value="Ampollas o llagas dolorosas">
+                <label for="ampollas">Ampollas o llagas dolorosas</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="picazon" class="symptom-checkbox" value="Picazón o irritación genital">
+                <label for="picazon">Picazón o irritación genital</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="ganglios" class="symptom-checkbox" value="Ganglios linfáticos inflamados">
+                <label for="ganglios">Ganglios linfáticos inflamados</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="fiebre" class="symptom-checkbox" value="Fiebre o escalofríos">
+                <label for="fiebre">Fiebre o escalofríos</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="fatiga" class="symptom-checkbox" value="Fatiga o debilidad">
+                <label for="fatiga">Fatiga o debilidad</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="erupcion" class="symptom-checkbox" value="Erupción cutánea">
+                <label for="erupcion">Erupción cutánea</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="nausea" class="symptom-checkbox" value="Náusea o vómitos">
+                <label for="nausea">Náusea o vómitos</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="dolor-garganta" class="symptom-checkbox" value="Dolor de garganta">
+                <label for="dolor-garganta">Dolor de garganta</label>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+              <button id="evaluate-btn" class="btn btn-primary">Ver Resultados</button>
+              <button id="reset-btn" class="btn btn-secondary">Limpiar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RESULTS SECTION -->
+      <div id="results-section" class="hidden"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>ETS InfoPlus</h3>
+        <p>Plataforma integral para educación y prevención de ETS.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="educacion.html">Educación</a></li>
+          <li><a href="autoevaluacion.html">Autoevaluación</a></li>
+          <li><a href="clinicas.html">Clínicas</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Información</h3>
+        <ul>
+          <li><a href="#privacidad">Privacidad</a></li>
+          <li><a href="#terminos">Términos</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <p>Email: info@etsinfopluss.com</p>
+        <p>Teléfono: +57 1 2345678</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 ETS InfoPlus. Todos los derechos reservados.</p>
+      <p style="margin-top: 0.5rem; font-size: 0.85rem;">Proyecto de investigación - Modalidad Prototipo</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
+
